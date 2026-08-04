@@ -56,8 +56,18 @@ export function ParallaxImage({
   return (
     <div ref={containerRef} className="absolute inset-0 overflow-hidden">
       <div ref={layerRef} className="absolute inset-x-0 -inset-y-[10%]">
-        <Image src={src} alt={alt} fill priority={priority} sizes={sizes} className="object-cover" />
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          priority={priority}
+          sizes={sizes}
+          quality={90}
+          className="object-cover [filter:contrast(1.05)_saturate(1.08)]"
+        />
       </div>
+      <div className="film-grain" aria-hidden="true" />
+      <div className="hero-vignette" aria-hidden="true" />
     </div>
   );
 }

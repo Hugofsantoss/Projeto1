@@ -156,3 +156,26 @@ body {
 .pretty {
   text-wrap: pretty;
 }
+
+/**
+ * Grão cinematográfico sutil para heróis em tela cheia.
+ * Além de reforçar a leitura "cinematográfica" pedida no projeto, a textura
+ * quebra levemente o esticamento de fotos-fonte com resolução limitada —
+ * uma mitigação de design para a falta de originais em alta resolução no
+ * site atual do hotel (ver conversa do projeto).
+ */
+.film-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 min(18vw, 220px) rgba(19, 17, 12, 0.45);
+}

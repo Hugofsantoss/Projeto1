@@ -38,10 +38,13 @@ export function HomeHero() {
             fill
             priority={index === 0}
             sizes="100vw"
-            className="object-cover"
+            quality={90}
+            className="object-cover [filter:contrast(1.05)_saturate(1.08)]"
           />
         </motion.div>
       </AnimatePresence>
+      <div className="film-grain" aria-hidden="true" />
+      <div className="hero-vignette" aria-hidden="true" />
       <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/35 to-stone-950/40" />
 
       <Container className="relative z-10">
