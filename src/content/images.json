@@ -1,0 +1,986 @@
+{
+  "turismo": [
+    {
+      "src": "/images/turismo/1-cachoeira-do-indio.jpg",
+      "alt": "Cachoeira do Índio",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/2-cachoeira-do-viana.jpg",
+      "alt": "Cachoeira do Viana",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/3-cachoeira-chica-dona.jpg",
+      "alt": "Cachoeira Chica Dona",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/4-cachoeira-tinta-roxa.jpg",
+      "alt": "Cachoeira Tinta Roxa",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/5-cachoeira-do-mingu.jpg",
+      "alt": "Cachoeira do Mingú",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/6-cachoeira-do-alemao.jpg",
+      "alt": "Cachoeira do Alemão",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/7-cachoeira-do-sino-1.jpg",
+      "alt": "Cachoeira do Sino",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/8-cachoeira-do-sansa-4.jpg",
+      "alt": "Cachoeira do Sansa",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/9-mirante-do-gandarela-2.jpg",
+      "alt": "Mirante do Gandarela",
+      "cover": false
+    },
+    {
+      "src": "/images/turismo/foto-rio-acima.jpg",
+      "alt": "Rio Acima, MG",
+      "cover": false
+    }
+  ],
+  "eventos": [
+    {
+      "src": "/images/eventos/espaco-capa-1.jpg",
+      "alt": "Espaço para eventos",
+      "cover": true
+    },
+    {
+      "src": "/images/eventos/espaco-capa.jpg",
+      "alt": "Espaço para eventos",
+      "cover": true
+    },
+    {
+      "src": "/images/eventos/registros-capa.jpg",
+      "alt": "Registro fotográfico de evento",
+      "cover": true
+    },
+    {
+      "src": "/images/eventos/sala-convencoes-capa.jpg",
+      "alt": "Sala de convenções",
+      "cover": true
+    },
+    {
+      "src": "/images/eventos/1-sala-mundo-1-1.jpg",
+      "alt": "Sala corporativa para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/1-sala-mundo-2-1.jpg",
+      "alt": "Sala corporativa para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/1-sala-mundo-3-2.jpg",
+      "alt": "Sala corporativa para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/1-sala-mundo-4-1.jpg",
+      "alt": "Sala corporativa para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/2-ao-ar-livre-1.jpg",
+      "alt": "Espaço ao ar livre para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/2-ao-ar-livre-2.jpg",
+      "alt": "Espaço ao ar livre para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/2-ao-ar-livre-3.jpg",
+      "alt": "Espaço ao ar livre para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/2-ao-ar-livre-4.jpg",
+      "alt": "Espaço ao ar livre para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/3-restaurante-1.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/3-restaurante-2.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/3-restaurante-3.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/3-restaurante-4.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/coffee-break-1.jpg",
+      "alt": "Coffee break de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/coffee-break-2.jpg",
+      "alt": "Coffee break de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/coffee-break-3.jpg",
+      "alt": "Coffee break de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/coffee-break-4.jpg",
+      "alt": "Coffee break de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/espaco-2-1.jpg",
+      "alt": "Espaço para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/espaco-2.jpg",
+      "alt": "Espaço para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/estrutura-eventos-5.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/estrutura-eventos-6.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/estrutura-eventos-7.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/estrutura-eventos-8.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/estrutura-eventos-9.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/eventos.jpg",
+      "alt": "Estrutura para eventos",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/registros-3.jpg",
+      "alt": "Registro fotográfico de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/registros-4.jpg",
+      "alt": "Registro fotográfico de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/registros-5.jpg",
+      "alt": "Registro fotográfico de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/registros-6.jpg",
+      "alt": "Registro fotográfico de evento",
+      "cover": false
+    },
+    {
+      "src": "/images/eventos/sala-convencoes-2.jpg",
+      "alt": "Sala de convenções",
+      "cover": false
+    }
+  ],
+  "experiencias": [
+    {
+      "src": "/images/experiencias/adega-capa.jpg",
+      "alt": "Adega",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/balanco-mirante-capa.jpg",
+      "alt": "Balanço no mirante",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/balanco-piscina-capa.jpg",
+      "alt": "Balanço na piscina",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/beach-tennis-capa.jpg",
+      "alt": "Quadra de beach tennis",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/biblioteca-capa.jpg",
+      "alt": "Biblioteca",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/casa-coracao-capa.jpg",
+      "alt": "Casa Coração",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/cascata-capa-1.jpg",
+      "alt": "Cascata da piscina aquecida",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/curral-capa.jpg",
+      "alt": "Curral / fazendinha",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/divino-pomar-capa.jpg",
+      "alt": "Divino Pomar",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/espaco-cafe-capa.jpg",
+      "alt": "Espaço café",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/espaco-kids-capa.jpg",
+      "alt": "Espaço kids",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/espaco-oracao-capa.jpg",
+      "alt": "Espaço de oração",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/espaco-relaxamento-capa.jpg",
+      "alt": "Espaço de relaxamento",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/estacionamento-capa.jpg",
+      "alt": "Estacionamento",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/exposicao-arte-capa.jpg",
+      "alt": "Exposição de arte",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/fauna-capa.jpg",
+      "alt": "Fauna nativa",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/flora-capa.jpg",
+      "alt": "Flora nativa",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/gazebos-capa.jpg",
+      "alt": "Gazebos",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/guarda-sol-capa.jpg",
+      "alt": "Área de guarda-sóis",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/hidromassagem-capa-1.jpg",
+      "alt": "Hidromassagem",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/horta-capa.jpg",
+      "alt": "Horta orgânica",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/jardim-capa.jpg",
+      "alt": "Jardim",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/lounge-capa.jpg",
+      "alt": "Lounge",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/mirante-capa.jpg",
+      "alt": "Mirante Topo do Mundo",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/mirante-das-aguas-capa.jpg",
+      "alt": "Mirante das Águas",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/playground-capa.jpg",
+      "alt": "Playground",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/poco-dos-desejos-capa.jpg",
+      "alt": "Poço dos Desejos",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/portaria-capa.jpg",
+      "alt": "Portaria",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-jesus-capa.jpg",
+      "alt": "Capela Sagrado Coração de Jesus",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-maria-capa-1.jpg",
+      "alt": "Capela Sagrado Coração de Maria",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-maria-capa.jpg",
+      "alt": "Capela Sagrado Coração de Maria",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/spa-capa-1.jpg",
+      "alt": "Spa Vida Bela",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/templo-da-meditacao-capa-1.jpg",
+      "alt": "Templo da Meditação",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/triciclo-capa.jpg",
+      "alt": "Passeio de triciclo",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/trilha-3-pedras-capa.jpg",
+      "alt": "Trilha das Três Pedras",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/trilha-oracao-capa.jpg",
+      "alt": "Trilha da Oração",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/trilha-topo-do-mundo-capa.jpg",
+      "alt": "Trilha Topo do Mundo",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/via-gandarela-capa.jpg",
+      "alt": "Via Gandarela",
+      "cover": true
+    },
+    {
+      "src": "/images/experiencias/academia-1.jpg",
+      "alt": "Academia",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/academia-2.jpg",
+      "alt": "Academia",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/adega-2.jpg",
+      "alt": "Adega",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/almoco-domingo-1.jpg",
+      "alt": "Almoço de domingo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/almoco-domingo-2.jpg",
+      "alt": "Almoço de domingo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/arvorismo-1.jpg",
+      "alt": "Arvorismo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/arvorismo-2.jpg",
+      "alt": "Arvorismo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/balanco-mirante-2.jpg",
+      "alt": "Balanço no mirante",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/balanco-piscina-2.jpg",
+      "alt": "Balanço na piscina",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/beach-tennis-2.jpg",
+      "alt": "Quadra de beach tennis",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/biblioteca-2.jpg",
+      "alt": "Biblioteca",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/campinho-1.jpg",
+      "alt": "Campinho",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/campinho-2.jpg",
+      "alt": "Campinho",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/casa-coracao-2.jpg",
+      "alt": "Casa Coração",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/cascata-2.jpg",
+      "alt": "Cascata da piscina aquecida",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/cineminha.jpg",
+      "alt": "Cineminha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/curral-2.jpg",
+      "alt": "Curral / fazendinha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/dardos-1.jpg",
+      "alt": "Dardos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/dardos-2.jpg",
+      "alt": "Dardos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/diversao-gandarela-1.jpg",
+      "alt": "Diversão Gandarela",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/diversao-gandarela-2.jpg",
+      "alt": "Diversão Gandarela",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/divino-pomar-2.jpg",
+      "alt": "Divino Pomar",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/espaco-cafe.jpg",
+      "alt": "Espaço café",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/espaco-gamer.jpg",
+      "alt": "Espaço gamer",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/espaco-kids-2.jpg",
+      "alt": "Espaço kids",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/espaco-oracao-2.jpg",
+      "alt": "Espaço de oração",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/espaco-relaxamento-2.jpg",
+      "alt": "Espaço de relaxamento",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/estacionamento-2.jpg",
+      "alt": "Estacionamento",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/exposicao-arte-2.jpg",
+      "alt": "Exposição de arte",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/fauna-2.jpg",
+      "alt": "Fauna nativa",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/fazendinha-1.jpg",
+      "alt": "Fazendinha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/fazendinha-2.jpg",
+      "alt": "Fazendinha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/flora-2.jpg",
+      "alt": "Flora nativa",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/gazebos-2.jpg",
+      "alt": "Gazebos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/guarda-sol-2-1.jpg",
+      "alt": "Área de guarda-sóis",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/hidromassagem-2.jpg",
+      "alt": "Hidromassagem",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/horta-2.jpg",
+      "alt": "Horta orgânica",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/jardim-2.jpg",
+      "alt": "Jardim",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/lareira-1.jpg",
+      "alt": "Lareira",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/lareira-2.jpg",
+      "alt": "Lareira",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/lojinha-1.jpg",
+      "alt": "Lojinha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/lojinha-2.jpg",
+      "alt": "Lojinha",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/lounge-2.jpg",
+      "alt": "Lounge",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/mini-golfe-1.jpg",
+      "alt": "Mini golfe",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/mini-golfe-2.jpg",
+      "alt": "Mini golfe",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/mirante-2.jpg",
+      "alt": "Mirante Topo do Mundo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/mirante-das-aguas-2.jpg",
+      "alt": "Mirante das Águas",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/petit-gourmet-1.jpg",
+      "alt": "Petit gourmet",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/petit-gourmet-2.jpg",
+      "alt": "Petit gourmet",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/piscina-2.jpg",
+      "alt": "Piscina aquecida",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/playground-2.jpg",
+      "alt": "Playground",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/poco-dos-desejos-2.jpg",
+      "alt": "Poço dos Desejos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/portaria-2.jpg",
+      "alt": "Portaria",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-jesus-2.jpg",
+      "alt": "Capela Sagrado Coração de Jesus",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-maria-2-1.jpg",
+      "alt": "Capela Sagrado Coração de Maria",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sagrado-coracao-maria-2.jpg",
+      "alt": "Capela Sagrado Coração de Maria",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sala-pintura-1.jpg",
+      "alt": "Sala de pintura",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sala-pintura-2.jpg",
+      "alt": "Sala de pintura",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/salao-jogos-1.jpg",
+      "alt": "Salão de jogos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/salao-jogos-2.jpg",
+      "alt": "Salão de jogos",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sauna-1.jpg",
+      "alt": "Sauna",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/sauna-2.jpg",
+      "alt": "Sauna",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/spa-2-1.jpg",
+      "alt": "Spa Vida Bela",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/templo-da-meditacao-2-1.jpg",
+      "alt": "Templo da Meditação",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/triciclo-2.jpg",
+      "alt": "Passeio de triciclo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/trilha-das-tres-pedras-2.jpg",
+      "alt": "Trilha das Três Pedras",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/trilha-oracao-2.jpg",
+      "alt": "Trilha da Oração",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/trilha-topo-do-mundo-2.jpg",
+      "alt": "Trilha Topo do Mundo",
+      "cover": false
+    },
+    {
+      "src": "/images/experiencias/via-gandarela-2.jpg",
+      "alt": "Via Gandarela",
+      "cover": false
+    }
+  ],
+  "acomodacoes": [
+    {
+      "src": "/images/acomodacoes/ao-redor-capa-1.jpg",
+      "alt": "Vista ao redor do quarto",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/bangalos-capa.jpg",
+      "alt": "Bangalô",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/incluso-capa.jpg",
+      "alt": "Amenidades incluídas no quarto",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/interior-capa.jpg",
+      "alt": "Interior do quarto",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/quartos-capa-1.jpg",
+      "alt": "Quarto",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/quartos-capa.jpg",
+      "alt": "Quarto",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/redario-capa.jpg",
+      "alt": "Redário",
+      "cover": true
+    },
+    {
+      "src": "/images/acomodacoes/acima-das-piscinas-1.jpg",
+      "alt": "Bangalôs acima das piscinas",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/acima-das-piscinas-2.jpg",
+      "alt": "Bangalôs acima das piscinas",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/acima-das-piscinas-3.jpg",
+      "alt": "Bangalôs acima das piscinas",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/ao-redor-2-1.jpg",
+      "alt": "Vista ao redor do quarto",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/bangalos-2.jpg",
+      "alt": "Bangalô",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/incluso-2.jpg",
+      "alt": "Amenidades incluídas no quarto",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/proximos-area-social-1-1.jpg",
+      "alt": "Bangalôs próximos à área social",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/proximos-area-social-2-1.jpg",
+      "alt": "Bangalôs próximos à área social",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/proximos-area-social-3-1.jpg",
+      "alt": "Bangalôs próximos à área social",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/quartos-2-1.jpg",
+      "alt": "Quarto",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/redario-2.jpg",
+      "alt": "Redário",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/rodeado-pela-natureza-2.jpg",
+      "alt": "Bangalôs rodeados pela natureza",
+      "cover": false
+    },
+    {
+      "src": "/images/acomodacoes/rodeado-pela-natureza-3.jpg",
+      "alt": "Bangalôs rodeados pela natureza",
+      "cover": false
+    }
+  ],
+  "restaurante": [
+    {
+      "src": "/images/restaurante/cafe-da-manha-capa-1-1.jpg",
+      "alt": "Café da manhã",
+      "cover": true
+    },
+    {
+      "src": "/images/restaurante/bar2.jpeg",
+      "alt": "Bar do hotel",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/bar3.jpeg",
+      "alt": "Bar do hotel",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/bar4.jpeg",
+      "alt": "Bar do hotel",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/bar5.jpeg",
+      "alt": "Bar do hotel",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/bar6.jpeg",
+      "alt": "Bar do hotel",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha-2-1-1.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha1.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha2.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha3.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha4.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/cafe-da-manha5.jpg",
+      "alt": "Café da manhã",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante-2-1.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante1.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante2.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante3.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante4.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante5.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante6.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    },
+    {
+      "src": "/images/restaurante/restaurante7.jpg",
+      "alt": "Restaurante Sabores da Serra",
+      "cover": false
+    }
+  ],
+  "home": [
+    {
+      "src": "/images/home/foto.jpg",
+      "alt": "Vista panorâmica do Hotel Serra do Gandarela",
+      "cover": false
+    },
+    {
+      "src": "/images/home/slide-1.jpg",
+      "alt": "Hotel Serra do Gandarela em meio à natureza",
+      "cover": false
+    },
+    {
+      "src": "/images/home/slide-2.jpg",
+      "alt": "Hotel Serra do Gandarela em meio à natureza",
+      "cover": false
+    }
+  ],
+  "brand": [
+    {
+      "src": "/images/brand/logo-gandarela.png",
+      "alt": "Hotel Serra do Gandarela",
+      "cover": false
+    }
+  ]
+}
